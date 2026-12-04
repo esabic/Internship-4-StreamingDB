@@ -36,7 +36,13 @@ CREATE TYPE EMPLOYEE_ROLE AS ENUM(
 CREATE TYPE SUBSCRIPTION_PLAN AS ENUM(
 	'basic',
 	'standard',
-	'premium'
+	'premium',
+	'student',
+	'family',
+	'family_plus',
+	'premium_plus',
+	'ultimate',
+	'business'
 );
 
 CREATE TYPE SCREEN_QUALITY AS ENUM(
